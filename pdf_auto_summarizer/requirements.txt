@@ -1,0 +1,33 @@
+# PDF Auto Summarizer — Python Dependencies
+# External system dependency required separately: Tesseract OCR executable + language packs (eng, kan, hin, tam, tel)
+
+# Interface
+gradio>=6.0.0
+
+# PDF extraction & image preprocessing
+pymupdf>=1.24.0
+pytesseract>=0.3.13
+Pillow>=10.4.0
+opencv-python-headless>=4.10.0
+
+# TrOCR handwriting recognition (lazy-loaded only when user enables handwriting mode)
+transformers>=4.44.0
+torch>=2.3.0
+sentencepiece>=0.2.0
+
+# Local NLP & language detection
+nltk>=3.9.0
+scikit-learn>=1.5.0
+networkx>=3.3
+langdetect>=1.0.9
+
+# Optional Google Gemini AI SDK (official google-genai)
+google-genai>=1.0.0
+
+# Document exports
+reportlab>=4.2.0
+python-docx>=1.1.2
+
+# Configuration & testing
+python-dotenv>=1.0.1
+pytest>=8.3.0

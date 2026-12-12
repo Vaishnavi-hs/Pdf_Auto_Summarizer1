@@ -1,0 +1,6 @@
+{
+  "name": "PDF Auto Summarizer",
+  "description": "Multilingual PDF Auto Summarizer with PyMuPDF extraction, Tesseract OCR, TrOCR handwriting recognition, hybrid Gemini AI and local NLP summarization, Q&A, quizzes, flashcards, and PDF/TXT/DOCX exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
